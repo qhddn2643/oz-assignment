@@ -98,7 +98,7 @@ REST 방식에서는 리소스를 URL로 표현하고 HTTP 메서드를 통해 �
 | --- | --- | --- | --- |
 | Read | GET | 조회 | `/posts`, `/posts/{post_id}` |
 | Create | POST | 생성 | `/posts` |
-| Update | PUT | 전체 표현 교체 | `/posts/{post_id}` |
+| Update | PUT | 전체 변경 | `/posts/{post_id}` |
 | Update | PATCH | 부분 변경 | `/posts/{post_id}` |
 | Delete | DELETE | 삭제 | `/posts/{post_id}` |
 
